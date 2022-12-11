@@ -1,1 +1,3 @@
-## [Install: OL8](https://support.oracle.com/epmos/faces/DocumentDisplay?_afrLoop=22379261905690&parent=EXTERNAL_SEARCH&sourceId=HOWTO&id=2717454.1&_afrWindowMode=0&_adf.ctrl-state=bvltquep5_4)
+## Install
+
+[Document 2717454.1: Install for OL8](https://support.oracle.com/knowledge/Oracle%20Linux%20and%20Virtualization/2717454_1.html)
